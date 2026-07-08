@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Use — Pray First</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #222;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    line-height: 1.6;
+  }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
+  .updated { color: #888; font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 20px; font-weight: 600; margin-top: 36px; }
+  p, li { font-size: 15px; }
+  a { color: #6b46c1; }
+</style>
+</head>
+<body>
+
+<h1>Terms of Use</h1>
+<p class="updated">Last updated: 8 July 2026</p>
+
+<p>These Terms of Use govern your use of Pray First ("the app"), developed by LinkHive Platforms. By downloading or using the app, you agree to these terms.</p>
+
+<h2>The app</h2>
+<p>Pray First is a Christian prayer app offering daily prayer sessions, mood check-ins, journaling, and streak tracking. Praying and core journaling features are free forever. Pray First Plus is an optional paid tier offering additional features including Prayer Lock (app blocking), unlimited reminders, insights, and theme packs.</p>
+
+<h2>Subscriptions and purchases</h2>
+<p>Pray First Plus is available as an auto-renewing monthly subscription, an auto-renewing yearly subscription (with an optional free trial period), or a one-time lifetime purchase. All payments are processed through Google Play.</p>
+<ul>
+<li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period.</li>
+<li>You can cancel anytime through your Google Play account settings — Pray First does not process cancellations directly.</li>
+<li>Refunds are handled according to Google Play's refund policy, not by us directly.</li>
+<li>If a free trial is offered, you'll be charged automatically when the trial ends unless you cancel beforehand.</li>
+</ul>
+
+<h2>Acceptable use</h2>
+<p>You agree to use Pray First only for its intended purpose. You may not attempt to reverse-engineer, resell, or misuse the app in a way that disrupts its function for other users.</p>
+
+<h2>No warranty</h2>
+<p>Pray First is provided "as is." While we do our best to keep the app reliable and its content thoughtfully prepared, we don't guarantee it will be error-free or uninterrupted at all times. Prayer content generated in the app is intended for personal devotional use and is not a substitute for pastoral, medical, or professional counsel.</p>
+
+<h2>Limitation of liability</h2>
+<p>To the extent permitted by law, LinkHive Platforms is not liable for any indirect, incidental, or consequential damages arising from your use of the app.</p>
+
+<h2>Changes to these terms</h2>
+<p>We may update these terms from time to time. Continued use of the app after changes means you accept the updated terms.</p>
+
+<h2>Contact us</h2>
+<p>Questions about these terms? Email us at <a href="mailto:hbiancavanheerden@gmail.com">hbiancavanheerden@gmail.com</a>.</p>
+
+</body>
+</html>
